@@ -2,8 +2,8 @@
   {
     "path": "/MuYunyun/blog",
     "title": "Overview",
-    "count": 14,
-    "uniques": 12
+    "count": 17,
+    "uniques": 13
   },
   {
     "path": "/MuYunyun/blog/issues",
@@ -12,15 +12,21 @@
     "uniques": 4
   },
   {
-    "path": "/MuYunyun/blog/pulls",
-    "title": "/pulls",
-    "count": 4,
-    "uniques": 3
-  },
-  {
     "path": "/MuYunyun/blog/discussions",
     "title": "/discussions",
+    "count": 4,
+    "uniques": 2
+  },
+  {
+    "path": "/MuYunyun/blog/pulls",
+    "title": "/pulls",
     "count": 3,
+    "uniques": 2
+  },
+  {
+    "path": "/MuYunyun/blog/actions",
+    "title": "/actions",
+    "count": 2,
     "uniques": 2
   },
   {
@@ -42,8 +48,8 @@
     "uniques": 2
   },
   {
-    "path": "/MuYunyun/blog/blob/main/从0到1实现React/9.onChange事件以及受控组件.md",
-    "title": "/blob/main/从0到1实现React/9.onChange事件以及受控组件.md",
+    "path": "/MuYunyun/blog/pull/201",
+    "title": "/pull/201",
     "count": 2,
     "uniques": 2
   },
@@ -52,11 +58,5 @@
     "title": "/tree/main",
     "count": 2,
     "uniques": 2
-  },
-  {
-    "path": "/MuYunyun/blog/blob/main/React/React暗器百解.md",
-    "title": "/blob/main/React/React暗器百解.md",
-    "count": 2,
-    "uniques": 1
   }
 ]
