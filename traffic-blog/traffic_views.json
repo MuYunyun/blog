@@ -11058,14 +11058,14 @@
       "uniques": 5
     },
     {
-      "timestamp": "2026-11-25T00:00:00Z",
-      "count": 4,
-      "uniques": 4
-    },
-    {
       "timestamp": "2026-11-26T00:00:00Z",
       "count": 9,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-11-25T00:00:00Z",
+      "count": 4,
+      "uniques": 4
     },
     {
       "timestamp": "2026-11-27T00:00:00Z",
