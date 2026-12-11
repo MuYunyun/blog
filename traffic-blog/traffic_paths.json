@@ -3,7 +3,7 @@
     "path": "/MuYunyun/blog",
     "title": "Overview",
     "count": 14,
-    "uniques": 11
+    "uniques": 10
   },
   {
     "path": "/MuYunyun/blog/issues",
@@ -18,12 +18,6 @@
     "uniques": 2
   },
   {
-    "path": "/MuYunyun/blog/blob/main/React/Component_Design/AddressPicker.md",
-    "title": "/blob/main/React/Component_Design/AddressPicker.md",
-    "count": 3,
-    "uniques": 3
-  },
-  {
     "path": "/MuYunyun/blog/actions",
     "title": "/actions",
     "count": 2,
@@ -32,6 +26,12 @@
   {
     "path": "/MuYunyun/blog/blob/main/LeetCode/README.md",
     "title": "/blob/main/LeetCode/README.md",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/MuYunyun/blog/blob/main/React/Component_Design/AddressPicker.md",
+    "title": "/blob/main/React/Component_Design/AddressPicker.md",
     "count": 2,
     "uniques": 2
   },
